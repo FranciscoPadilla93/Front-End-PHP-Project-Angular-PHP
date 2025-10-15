@@ -1,0 +1,32 @@
+/* 1. Centrar el texto en la Toolbar */
+mat-toolbar {
+    /* Usar display flex para controlar el contenido interno */
+    display: flex;
+    /* Centrar el contenido horizontalmente (si hubieran más elementos) */
+    justify-content: center;
+}
+
+.content-container {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Estilo para los campos de formulario de Material */
+.form-card, .list-card {
+    width: 100%; 
+    margin-bottom: 20px;
+}
+mat-form-field {
+    width: 100%; /* Para que los campos ocupen todo el ancho */
+    margin-bottom: 15px;
+}
+
+/* Estilo para los botones en el HTML */
+button {
+    margin-right: 8px;
+}
+
+.list-table {
+    width: 100%;
+}
